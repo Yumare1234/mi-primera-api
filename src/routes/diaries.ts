@@ -1,6 +1,6 @@
 import express from 'express'
 
-const router = express.Router()
+const router = express.Router()  // Crea un enrutador de express para manejar las rutas relacionadas con los diarios
 
 router.get('/', (_req, res) => {
     res.send('Hello World, Welcome to my first API')
